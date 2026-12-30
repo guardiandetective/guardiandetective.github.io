@@ -24,7 +24,7 @@ article img{width:110px;border-radius:10px}em{font-style:normal;background:#ffd9
 (function(){
   var URL='https://script.google.com/macros/s/AKfycbxSw0cCti54UByvUG7fcmNTv8RpHTh1iv45e5PsgUF411o3tT1ip7ygjaiZS0gaWh9w/exec';
   var skip=false;
-  try{ if(/[?&]me=1/.test(location.search))localStorage.setItem('skipgc','t'); skip=localStorage.getItem('skipgc')==='t'; }catch(e){}
+  try{ if(/[?&]me=0/.test(location.search))localStorage.removeItem('skipgc'); if(/[?&]me=1/.test(location.search))localStorage.setItem('skipgc','t'); skip=localStorage.getItem('skipgc')==='t'; }catch(e){}
   function send(t,no,label){
     if(skip||navigator.webdriver||location.hostname!=='guardiandetective.github.io')return;
     fetch(URL,{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({t:t,no:no,label:label})}).catch(function(){});

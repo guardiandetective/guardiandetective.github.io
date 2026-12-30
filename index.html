@@ -20,4 +20,15 @@ article img{width:110px;border-radius:10px}em{font-style:normal;background:#ffd9
 <article><img src="002.jpg" alt=""><div><em>002</em><h2>페이코 리뷰적립 · 센토 치약 10개</h2><p>17,900원 결제 → 12,530P 페이백</p><small>구매 12/29~30 · 조기 마감 가능 · 조건은 앱에서 확인</small></div><a class="btn" href="http://payco.kr/NV4wN" rel="sponsored noopener" target="_blank">페이코 리뷰적립 열기</a></article>
 <article><img src="001.jpg" alt=""><div><em>001</em><h2>몽쉘 생크림케이크 카카오 12봉</h2><p>3,600원 (쿠폰 적용가)</p><small>12/27 확인 · 가격은 바뀔 수 있어요</small></div><a class="btn" href="https://link.coupang.com/a/jOQzgQ0NS8" rel="sponsored noopener" target="_blank">쿠팡에서 보기</a></article>
 <a href="https://link.coupang.com/a/jOSdYTMPQq" target="_blank" rel="sponsored" referrerpolicy="unsafe-url"><img src="https://ads-partners.coupang.com/banners/1073037?trackingCode=AF9748988&subId=&traceId=V0-301-879dd1202e5c73b2-I1073037&w=320&h=100" alt="쿠팡 파트너스 광고" style="display:block;width:100%;max-width:320px;height:auto;margin:auto"></a>
-</main></html>
+</main><script>
+if(/[?&]me=1/.test(location.search))localStorage.setItem('skipgc','t');
+document.querySelectorAll('a.btn,.ad a').forEach(function(a){
+  var c=a.closest('article'),no=c?c.querySelector('em').textContent:'배너';
+  var label=(a.textContent.trim()||'쿠팡 배너');
+  a.addEventListener('click',function(){
+    if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'click/'+no+' '+label,title:label,event:true});
+  });
+});
+</script>
+<script data-goatcounter="https://guardiandetective.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</html>
